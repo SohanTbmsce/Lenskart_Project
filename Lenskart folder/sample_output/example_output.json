@@ -1,0 +1,57 @@
+{
+  "total_images": 2,
+  "individual_results": [
+    {
+      "image_filename": "product1.jpg",
+      "measurements": {
+        "gender_expression": 2.5,
+        "visual_weight": -1.0,
+        "embellishment": 3.0,
+        "unconventionality": 1.5,
+        "formality": 4.0
+      },
+      "attributes": {
+        "dominant_colors": ["red", "gold", "white"],
+        "transparency": null,
+        "textures": ["smooth", "glossy"],
+        "structural_geometry": "rectangular",
+        "visible_wirecore": null,
+        "suitable_for_kids": null
+      }
+    },
+    {
+      "image_filename": "product2.jpg",
+      "measurements": {
+        "gender_expression": 1.8,
+        "visual_weight": -0.5,
+        "embellishment": 2.5,
+        "unconventionality": 2.0,
+        "formality": 3.5
+      },
+      "attributes": {
+        "dominant_colors": ["blue", "silver"],
+        "transparency": 0.9,
+        "textures": ["matte", "textured"],
+        "structural_geometry": "circular",
+        "visible_wirecore": true,
+        "suitable_for_kids": false
+      }
+    }
+  ],
+  "averaged_measurements": {
+    "gender_expression": 2.15,
+    "visual_weight": -0.75,
+    "embellishment": 2.75,
+    "unconventionality": 1.75,
+    "formality": 3.75
+  },
+  "combined_attributes": {
+    "dominant_colors": ["red", "gold", "white", "blue", "silver"],
+    "transparency": 0.9,
+    "textures": ["smooth", "glossy", "matte", "textured"],
+    "structural_geometry": "rectangular",
+    "visible_wirecore": true,
+    "suitable_for_kids": false
+  }
+}
+
